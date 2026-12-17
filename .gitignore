@@ -1,0 +1,32 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+conda-meta/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw datasets and binary IDX / compressed files (keep repo lightweight)
+*.idx3-ubyte
+*.idx1-ubyte
+*.gz
+data/
+datasets/
+images/
+
+# Environment variables & local config
+.env
+.env.*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
